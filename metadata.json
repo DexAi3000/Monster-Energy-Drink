@@ -1,0 +1,6 @@
+{
+  "name": "Monster Energy",
+  "description": "A premium, cinematic 3D web experience inspired by Monster Energy. Features React Three Fiber, Framer Motion, and GSAP-inspired scroll animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
